@@ -1,5 +1,4 @@
-# Local data and R session files
-/data/
+data/
 .Rhistory
 .RData
 .Rproj.user/
