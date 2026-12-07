@@ -1,0 +1,2 @@
+mean_difference,ci_low,ci_high,t_statistic,p_value,days_demand_better,days_tied,days_even_better
+26.825,24.501298168930607,29.14870183106939,22.764424244228117,2.631716129583091e-57,191,0,9
