@@ -1,0 +1,6 @@
+# Local data and R session files
+/data/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
